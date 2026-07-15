@@ -1,4 +1,3 @@
-Tabii ki, doğrudan konuya giren, GitHub profilinde harika duracak Türkçe ve sade bir `README.md` hazırladım. Bunu projenin ana klasörüne (`cafe_robot_ws`) doğrudan kaydedebilirsin:
 
 ---
 
@@ -41,4 +40,5 @@ Gazebo simülasyonunu ve robotu başlatmak için:
 ros2 launch cafe_robot_simulation simulation.launch.py
 
 ```
+# cafe_robot_simulation
 # cafe_robot_simulation
