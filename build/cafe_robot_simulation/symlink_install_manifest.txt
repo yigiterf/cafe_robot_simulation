@@ -1,0 +1,2 @@
+/home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/launch/simulation.launch.py
+/home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/urdf/cafe_robot.urdf
