@@ -1,3 +1,6 @@
+source;share/cafe_robot_simulation/hook/cmake_prefix_path.ps1
+source;share/cafe_robot_simulation/hook/cmake_prefix_path.dsv
+source;share/cafe_robot_simulation/hook/cmake_prefix_path.sh
 source;share/cafe_robot_simulation/local_setup.bash
 source;share/cafe_robot_simulation/local_setup.dsv
 source;share/cafe_robot_simulation/local_setup.ps1

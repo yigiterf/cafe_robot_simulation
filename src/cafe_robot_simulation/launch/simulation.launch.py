@@ -1,7 +1,7 @@
 import os
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
-from launch.actions import IncludeLaunchDescription, DeclareLaunchArgument
+from launch.actions import IncludeLaunchDescription, DeclareLaunchArgument, ExecuteProcess
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
@@ -23,12 +23,24 @@ def generate_launch_description():
         parameters=[{'robot_description': robot_desc}]
     )
 
-    # 2. Boş Gazebo Dünyasını Başlatma (ROS2 Gazebo paketinden hazır launch dosyasını çağırıyoruz)
+    # 2. Kendi Kafe Dünyamızı Gazebo'da Başlatma
+    # NOT: gazebo.launch.py 'world' argümanını almıyor/iletmiyor, bu yüzden
+    # gzserver ve gzclient'ı ayrı ayrı include edip 'world'ü doğrudan gzserver'a veriyoruz.
+    world_file = os.path.join(pkg_share, 'worlds', 'cafe.world')
     gazebo_share = get_package_share_directory('gazebo_ros')
-    gazebo = IncludeLaunchDescription(
+    gzserver = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
-            os.path.join(gazebo_share, 'launch', 'gazebo.launch.py')
-        )
+            os.path.join(gazebo_share, 'launch', 'gzserver.launch.py')
+        ),
+        launch_arguments={'world': world_file}.items()
+    )
+    # gzclient.launch.py'yi kullanmıyoruz: içindeki 'libgazebo_ros_eol_gui.so' eklentisi
+    # (Gazebo Classic'in "end of life" uyarı penceresi) kamera hazır olmadan ona erişmeye
+    # çalışıp çöküyor (bilinen gazebo_ros_pkgs hatası). gzclient'ı bu eklenti olmadan
+    # doğrudan çalıştırıyoruz.
+    gzclient = ExecuteProcess(
+        cmd=['gzclient'],
+        output='screen'
     )
 
     # 3. Robotu Gazebo İçinde Canlandırma (Spawn) Düğümü
@@ -41,7 +53,8 @@ def generate_launch_description():
 
     return LaunchDescription([
         robot_state_publisher,
-        gazebo,
+        gzserver,
+        gzclient,
         spawn_robot
     ])
 

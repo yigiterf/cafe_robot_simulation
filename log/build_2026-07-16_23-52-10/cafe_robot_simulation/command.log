@@ -1,0 +1,4 @@
+Invoking command in '/home/fudoshin/Desktop/cafe_robot_ws/build/cafe_robot_simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/fudoshin/Desktop/cafe_robot_ws/build/cafe_robot_simulation -- -j12 -l12
+Invoked command in '/home/fudoshin/Desktop/cafe_robot_ws/build/cafe_robot_simulation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/fudoshin/Desktop/cafe_robot_ws/build/cafe_robot_simulation -- -j12 -l12
+Invoking command in '/home/fudoshin/Desktop/cafe_robot_ws/build/cafe_robot_simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/fudoshin/Desktop/cafe_robot_ws/build/cafe_robot_simulation
+Invoked command in '/home/fudoshin/Desktop/cafe_robot_ws/build/cafe_robot_simulation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/fudoshin/Desktop/cafe_robot_ws/build/cafe_robot_simulation

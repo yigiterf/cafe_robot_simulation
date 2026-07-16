@@ -1,0 +1,1 @@
+/home/fudoshin/Desktop/cafe_robot_ws/build/cafe_robot_simulation/ament_cmake_core/cafe_robot_simulationConfig.cmake

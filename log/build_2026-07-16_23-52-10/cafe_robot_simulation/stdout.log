@@ -1,0 +1,22 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/launch/simulation.launch.py
+-- Up-to-date symlink: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/urdf/cafe_robot.urdf
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/worlds/cafe.world
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/rviz/.gitkeep
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/maps/.gitkeep
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/ament_index/resource_index/package_run_dependencies/cafe_robot_simulation
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/ament_index/resource_index/parent_prefix_path/cafe_robot_simulation
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/environment/ament_prefix_path.sh
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/environment/ament_prefix_path.dsv
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/environment/path.sh
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/environment/path.dsv
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/local_setup.bash
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/local_setup.sh
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/local_setup.zsh
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/local_setup.dsv
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/package.dsv
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/ament_index/resource_index/packages/cafe_robot_simulation
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/cmake/cafe_robot_simulationConfig.cmake
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/cmake/cafe_robot_simulationConfig-version.cmake
+-- Symlinking: /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/package.xml
