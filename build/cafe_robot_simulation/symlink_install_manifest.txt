@@ -1,8 +1,13 @@
+/home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/launch/__pycache__/simulation.launch.cpython-310.pyc
+/home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/launch/nav2.launch.py
 /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/launch/simulation.launch.py
 /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/urdf/cafe_robot.urdf
 /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/worlds/cafe.world
 /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/rviz/.gitkeep
 /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/maps/.gitkeep
+/home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/maps/cafe_map.pgm
+/home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/maps/cafe_map.yaml
+/home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/params/nav2_params.yaml
 /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/ament_index/resource_index/package_run_dependencies/cafe_robot_simulation
 /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/ament_index/resource_index/parent_prefix_path/cafe_robot_simulation
 /home/fudoshin/Desktop/cafe_robot_ws/install/cafe_robot_simulation/share/cafe_robot_simulation/environment/ament_prefix_path.sh

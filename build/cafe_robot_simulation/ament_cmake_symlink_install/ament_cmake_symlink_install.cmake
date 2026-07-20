@@ -315,8 +315,8 @@ message(STATUS "Execute custom install script")
 
 # begin of custom install code
 
-# install(DIRECTORY "launch" "urdf" "worlds" "rviz" "maps" "DESTINATION" "share/cafe_robot_simulation")
-ament_cmake_symlink_install_directory("/home/fudoshin/Desktop/cafe_robot_ws/src/cafe_robot_simulation" DIRECTORY "launch" "urdf" "worlds" "rviz" "maps" "DESTINATION" "share/cafe_robot_simulation")
+# install(DIRECTORY "launch" "urdf" "worlds" "rviz" "maps" "params" "DESTINATION" "share/cafe_robot_simulation")
+ament_cmake_symlink_install_directory("/home/fudoshin/Desktop/cafe_robot_ws/src/cafe_robot_simulation" DIRECTORY "launch" "urdf" "worlds" "rviz" "maps" "params" "DESTINATION" "share/cafe_robot_simulation")
 
 # install(FILES "/home/fudoshin/Desktop/cafe_robot_ws/build/cafe_robot_simulation/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/cafe_robot_simulation" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
 ament_cmake_symlink_install_files("/home/fudoshin/Desktop/cafe_robot_ws/src/cafe_robot_simulation" FILES "/home/fudoshin/Desktop/cafe_robot_ws/build/cafe_robot_simulation/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/cafe_robot_simulation" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")

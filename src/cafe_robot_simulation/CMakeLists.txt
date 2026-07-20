@@ -14,6 +14,7 @@ install(DIRECTORY
   worlds
   rviz
   maps
+  params
   DESTINATION share/${PROJECT_NAME}
 )
 
