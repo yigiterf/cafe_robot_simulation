@@ -16,12 +16,13 @@ def generate_launch_description():
         robot_desc = infp.read()
 
     # 1. Robot State Publisher Düğümü (URDF modelini ROS2'ye tanıtır)
+
     robot_state_publisher = Node(
-        package='robot_state_publisher',
-        executable='robot_state_publisher',
-        output='screen',
-        parameters=[{'robot_description': robot_desc}]
-    )
+    package='robot_state_publisher',
+    executable='robot_state_publisher',
+    output='screen',
+    parameters=[{'robot_description': robot_desc, 'use_sim_time':True}]
+)
 
     # 2. Kendi Kafe Dünyamızı Gazebo'da Başlatma
     # NOT: gazebo.launch.py 'world' argümanını almıyor/iletmiyor, bu yüzden
